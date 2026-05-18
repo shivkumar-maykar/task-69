@@ -1,0 +1,362 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,body{
+  height: 100%;
+  width: 100%;
+}
+@font-face {
+  font-family: Helvetica;
+  src: url('./assets/fonts/HelveticaNeueLight.otf');
+}
+body::-webkit-scrollbar{
+  display: none;
+}
+
+
+#root{
+  background-color: #F4F5F7;
+  font-family: 'Helvetica';
+  transition: all ease 0.3s;
+  
+}
+
+
+#navbar{
+  width: 100%;
+  padding: 30px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+#left-nav h2{
+  font-weight: 100 ;
+}
+#middle-nav{
+  font-size: 1rem;
+  font-weight: 100;
+  display: flex;
+  align-items: center;
+  gap: 80px;
+}
+#middle-nav h3{
+    cursor: pointer;
+}
+#middle-nav-btn{
+    padding: 5px 10px;
+    border-radius: 50px;
+    cursor: pointer;
+    border: 2px solid rgb(218, 215, 215);
+}
+#middle-nav-btn:active{
+  scale: 0.97;
+}
+#right-nav-btn{
+    padding: 10px 20px;
+    border-radius: 50px;
+    cursor: pointer;
+    color: white;
+    background-color: #0D1A2C;
+    border: none;
+}
+#right-nav-btn:active{
+  scale: 0.97;
+}
+
+
+
+#top_box{
+  margin: 0px 40px;
+  padding: 40px;
+  border-radius: 20px;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  background-image: url(https://img.magnific.com/free-photo/young-couple-playing-tennis-court_1303-16317.jpg?semt=ais_hybrid&w=740&q=80);
+
+  background-position: center;
+  background-size: cover;
+}
+#top_upper_box{
+  padding: 150px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+}
+#top_upper_box_h2{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  font-size: 2.3rem;
+  font-weight: 100;
+  letter-spacing: 2px;
+}
+#top_upper_box_p{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.3rem;
+  font-weight: 200;
+}
+
+#top_upper_btn{
+  font-size: 1rem;
+  font-weight: 100;
+  color: white;
+  letter-spacing: 1px;
+  padding: 10px 20px;
+  background-color: #0D1A2C;
+  border-radius: 50px;
+  cursor: pointer;
+  border: none;
+}
+#top_upper_btn:active{
+  scale: 0.97;
+}
+
+#top_lower_box{
+  display: flex;
+  justify-content: space-between;
+}
+#top_lower_box_left{
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+#top_lower_box_right{
+  display: flex;
+  gap: 20px;
+}
+#top_lower_box_right a{
+      color: white;
+      font-size: 1rem;
+}
+
+
+
+
+#middle_box{
+  margin: 40px;
+}
+#middle_box_upper_div{
+  display: flex;
+  justify-content: space-between;
+  padding: 50px 0px;
+}
+#middle_box_upper_btn{
+  font-size: 1rem;
+  font-weight: 100;
+  padding: 8px;
+  border-radius: 25px;
+  border: 2px solid rgb(189, 186, 186);
+  cursor: pointer;
+}
+#middle_box_upper_btn:active{
+  scale: 0.97;
+}
+#middle_box_upper_div_h3{
+  font-size: 1.5rem;
+  font-weight: 200;
+  line-height: 35px;
+}
+
+#middle_box_middle_div{
+  display: flex;
+  justify-content: space-between;
+  margin: 20px 0px;
+}
+.middle_box_middle_div_boxes{
+  border-radius: 40px;
+  height: 450px;
+  width: 470px;
+  padding: 30px;
+}
+#middle_box_middle_div_left_box{
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  line-height: 40px;
+  font-size: 1.5rem;
+  color: white;
+  background-color: #0D1A2C;
+  font-weight:200;
+}
+#middle_box_middle_div_middle_box{
+  background-color: #016FCB;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#middle_box_middle_div_middle_box button{
+  padding: 15px 25px;
+  border-radius: 50px;
+  font-size: 1.4rem;
+  color: white;
+  font-weight: 200;
+  background: rgba(255, 255, 255, 0.262);
+  border: none;
+}
+#middle_box_middle_div_right_div{
+  background-color: #e6e6e6;
+  display: flex;
+  flex-direction: column;
+  align-items: self-start;
+  justify-content: flex-start;
+  gap: 20px;
+}
+#middle_box_middle_div_right_div h1{
+  font-size: 5rem;
+}
+#middle_box_middle_div_right_div h2{
+  font-size: 1.5rem;
+}
+#middle_box_middle_div_right_div p{
+  font-size: 1.2rem;
+}
+
+#middle_box_lower_div{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+#middle_box_lower_div_top_box{
+  font-size: 1.2rem;
+  font-weight: 100;
+  padding: 30px;
+}
+#middle_box_lower_div_below_box{
+  margin: 40px;
+  display: flex;
+  justify-content: space-around;
+  gap: 150px;
+}
+.middle_text_box{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  
+}
+.middle_text_box h1{
+  font-size: 3rem;
+  font-weight: 900;
+}
+.middle_text_box p{
+  font-size: 1.2rem;
+  font-weight: 100;
+}
+
+
+
+
+#bottom_box{
+  margin: 0px 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.line{
+  border: none;
+  height: 1px;
+  background-color: #dee0e4;
+}
+#bottom_box_lower_div{
+  display: flex;
+  justify-content: space-between;
+  margin:  60px 0px;
+}
+.bottom_box_lower_div_boxes{
+  height: 400px;
+  width: 470px;
+  border-radius: 40px;
+  padding: 25px;
+}
+#bottom_box_lower_div_left_box{
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+#bottom_box_lower_div_left_box_top_btn{
+  padding: 8px;
+  border-radius: 20px;
+  font-size: 1.1rem;
+  border: 2px solid rgb(201, 201, 201);
+  background: transparent;
+  cursor: pointer;
+}
+#bottom_box_lower_div_left_box_top_btn:active{
+  scale: 0.97 ;
+}
+#bottom_box_lower_div_left_box h2{
+  font-size: 1.6rem;
+}
+#bottom_box_lower_div_left_box_bottom_btn{
+  background-color: #0D1A2C;
+  color: white;
+  padding: 10px;
+  font-size: 1.2rem;
+  font-weight: 100;
+  border-radius: 25px;
+  cursor: pointer;
+}
+#bottom_box_lower_div_left_box_bottom_btn:active{
+  scale: 0.97;
+}
+
+#bottom_box_lower_div_middle_box{
+  background-image: url(https://live-production.wcms.abc-cdn.net.au/436be8afef9c645fd43f600a6992a0f7?impolicy=wcms_crop_resize&cropH=1924&cropW=2883&xPos=1&yPos=0&width=862&height=575);
+  background-position: center;
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+  color: white;
+}
+#bottom_box_lower_div_middle_box_btn{
+  padding: 10px 20px;
+  font-size: 1.1rem;
+  font-weight: 100;
+  border-radius: 25px;
+  cursor: pointer;
+  background: transparent;
+  border: none;
+  background-color: rgb(20, 16, 16);
+  color: white;
+}
+#bottom_box_lower_div_middle_box_btn:active{
+  scale: 0.97;
+}
+#bottom_box_lower_div_right_box{
+  display:flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+  background-image: url(https://static.vecteezy.com/system/resources/thumbnails/048/842/065/small_2x/tennis-ball-and-racket-with-room-for-copy-photo.jpg);
+  background-position: center;
+  background-size: cover;
+}
+#bottom_box_lower_div_right_box_btn{
+  padding: 10px 20px;
+  font-size: 1.1rem;
+  font-weight: 100;
+  border-radius: 25px;
+  cursor: pointer;
+  background: transparent;
+  border: none;
+  background-color: rgb(202, 202, 202);
+  color: white;
+}
+#bottom_box_lower_div_right_box_btn:active{
+  scale: 0.97;
+}
+#bottom_box_lower_div_right_box h2{
+  font-size: 1.2rem;
+  font-weight: 250;
+}
